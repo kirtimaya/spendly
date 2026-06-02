@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "PowerShell(.\\\\venv\\\\Scripts\\\\python.exe app.py)",
+      "PowerShell(git add *)"
+    ]
+  }
+}
